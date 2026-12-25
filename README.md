@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/chelslava/chelslava/main/banner.png" width="100%" />
+  <img src="https://raw.githubusercontent.com/chelslava/chelslava/main/banner.png" width="100%" alt="Banner" />
 </p>
 
-<br/>
 <p align="center">
-  <b>🇷🇺 <a href="#russian">Русский</a></b> • 
+  <b>🇷🇺 <a href="#russian">Русский</a></b> •
   <b>🇺🇸 <a href="#english">English</a></b>
 </p>
 
@@ -19,8 +18,6 @@
 Разрабатываю и проектирую системы автоматизации уровня enterprise:
 от RPA-процессов до AI-ассистентов и архитектуры интеграций.
 
----
-
 ### 🧠 Экспертиза
 
 * RPA архитектура (Dispatcher / Performer, очереди, retry, failover)
@@ -28,7 +25,6 @@
 * Автоматизация бизнес-процессов и интеграции
 * Высоконагруженная обработка данных (Excel, API, scraping)
 
----
 ### 🚀 Проекты
 
 **🧩 [RPAForge](https://github.com/chelslava/rpaforge)**
@@ -37,8 +33,8 @@
 **⚡ [AutoFlow.NET](https://github.com/chelslava/autoflow-net)**
 Современный кроссплатформенный фреймворк автоматизации с элегантным YAML DSL.
 
-**⚙️ REFramework++**
-Расширенный RPA-framework с поддержкой Dispatcher / Performer и устойчивой обработки ошибок.
+**⚙️ REFramework++** *(in development)*
+Расширенный RPA-framework с поддержкой Dispatcher / Performer и устойчивой обработкой ошибок.
 
 ---
 
@@ -51,24 +47,12 @@
 Designing and building enterprise-grade automation systems:
 from RPA workflows to AI assistants and scalable architectures.
 
----
-
 ### 🧠 Expertise
 
 * RPA architecture (Dispatcher / Performer, queues, retry, failover)
 * AI systems (LLM, RAG, classification)
 * Business process automation & integrations
 * High-load data processing (Excel, API, scraping)
-
----
-
-### ⚙️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,rust,vscode,selenium,docker,git,postgres,powershell" />
-</p>
-
----
 
 ### 🚀 Projects
 
@@ -78,19 +62,29 @@ Automation framework focused on scalable architecture and reusable components.
 **⚡ [AutoFlow.NET](https://github.com/chelslava/autoflow-net)**
 A modern, cross-platform automation framework with elegant YAML DSL.
 
-**⚙️ REFramework++**
+**⚙️ REFramework++** *(in development)*
 Advanced RPA framework with Dispatcher / Performer execution model.
 
 ---
 
+### ⚙️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,rust,vscode,selenium,docker,git,postgres,powershell" alt="Tech stack" />
+</p>
+
 ### 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chelslava&show_icons=true&hide_border=true&bg_color=00000000" height="140"/>
-  <img src="https://streak-stats.demolab.com/?user=chelslava&theme=dark&hide_border=true" height="140"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=chelslava&show_icons=true&hide_border=true&bg_color=00000000&theme=github_dark" />
+    <img src="https://github-readme-stats.vercel.app/api?username=chelslava&show_icons=true&hide_border=true&bg_color=00000000" height="140" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=chelslava&theme=dark&background=00000000&hide_border=true" />
+    <img src="https://streak-stats.demolab.com/?user=chelslava&background=00000000&hide_border=true" height="140" alt="GitHub streak" />
+  </picture>
 </p>
-
----
 
 ### 🐍 Activity
 
@@ -109,18 +103,16 @@ Advanced RPA framework with Dispatcher / Performer execution model.
   />
 </picture>
 
----
-
 ### 📫 Contact
 
-Telegram: https://t.me/ChelSlava
-Email: [chelslava@gmail.com](mailto:chelslava@gmail.com)
+<p align="center">
+  <a href="https://t.me/ChelSlava">Telegram: @ChelSlava</a> •
+  <a href="mailto:chelslava@gmail.com">chelslava@gmail.com</a> •
+  <a href="https://github.com/chelslava">GitHub</a>
+</p>
 
 ---
 
-### ⚡
-
-```text
-Automation | AI | RPA
-Building systems, not scripts
-```
+<p align="center">
+  <code>Automation | AI | RPA — Building systems, not scripts</code>
+</p>
